@@ -12,6 +12,6 @@
 
 `Java` · `Spring Boot` · `Python` · `FastAPI` · `C#` · `.NET` · `Flutter / Dart` · `SQL` · `Arduino`
 
-🌍 English & Arabic (fluent) · Turkish (intermediate)
+🌍 English & Arabic (fluent) · Turkish & Tagalog (intermediate)
 
 📫 **Reach me:** elasarmohd@gmail.com · [LinkedIn](https://linkedin.com/in/mohamed-el-asar)
